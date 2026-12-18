@@ -678,10 +678,23 @@ class Bicycle(object):
             ax.plot([start[0, 0], end[0, 0]],
                     [-start[2, 0], -end[2, 0]], 'k')
             # torso
-            start = rider.yeadon_vec_to_bicycle_vec(human.K1.pos, mpar, bpar)
-            end = rider.yeadon_vec_to_bicycle_vec(human.B1.pos, mpar, bpar)
+            start = rider.yeadon_vec_to_bicycle_vec(human.P.pos, mpar, bpar)
+            end = rider.yeadon_vec_to_bicycle_vec(human.P.end_pos, mpar, bpar)
             ax.plot([start[0, 0], end[0, 0]],
                     [-start[2, 0], -end[2, 0]], 'k')
+            start = rider.yeadon_vec_to_bicycle_vec(human.P.pos, mpar, bpar)
+            end = rider.yeadon_vec_to_bicycle_vec(human.P.end_pos, mpar, bpar)
+            ax.plot([start[0, 0], end[0, 0]],
+                    [-start[2, 0], -end[2, 0]], 'k')
+            start = rider.yeadon_vec_to_bicycle_vec(human.T.pos, mpar, bpar)
+            end = rider.yeadon_vec_to_bicycle_vec(human.T.end_pos, mpar, bpar)
+            ax.plot([start[0, 0], end[0, 0]],
+                    [-start[2, 0], -end[2, 0]], 'k')
+            start = rider.yeadon_vec_to_bicycle_vec(human.C.pos, mpar, bpar)
+            end = rider.yeadon_vec_to_bicycle_vec(human.C.end_pos, mpar, bpar)
+            ax.plot([start[0, 0], end[0, 0]],
+                    [-start[2, 0], -end[2, 0]], 'k')
+
             # B1: upper arm
             start = rider.yeadon_vec_to_bicycle_vec(human.B1.pos, mpar, bpar)
             end = rider.yeadon_vec_to_bicycle_vec(human.B2.pos, mpar, bpar)
